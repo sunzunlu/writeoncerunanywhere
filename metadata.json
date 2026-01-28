@@ -1,0 +1,5 @@
+{
+  "name": "Mobile Order Card Component",
+  "description": "A high-fidelity React component for mobile e-commerce order displays, featuring multiple items, price breakdowns with custom currency icons, and action buttons.",
+  "requestFramePermissions": []
+}
